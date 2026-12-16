@@ -1,10 +1,10 @@
 {
-  "versionCode": 22,
-  "versionName": "4.9",
+  "versionCode": 23,
+  "versionName": "5.0",
   "force": true,
-  "notes": "• البرنامج بقى عربي وإنجليزي — غيّر اللغة من صفحة «تحديث»\n• اختار الجودة والصيغة قبل التحميل من أي موقع (تيك توك، إنستجرام، يوتيوب…)\n• فيديو: MP4 / MKV / MOV / WEBM / AVI — صوت: MP3 / M4A / WAV / OPUS / FLAC\n• تحليل الفيديو أسرع والتحميل بيبدأ علطول",
+  "notes": "• جديد: «إيه الصوت ده؟» — اعرف اسم أي أغنية أو قارئ قرآن أو أنشودة\n• من الزرار العائم: دوس عليه واختار تحميل الفيديو أو «إيه الصوت ده؟»\n• بيعرف الصوت من رابط الفيديو، أو يسمع الصوت اللي حواليك، أو من أي حاجة في المكتبة\n• حمّل الأغنية أو التلاوة اللي اتعرفت بضغطة\n• فيديو الشرح بقى يشتغل أسرع بكتير",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v4.9-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v4.9-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.0-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.0-arm32-old-phones.apk"
   }
 }
