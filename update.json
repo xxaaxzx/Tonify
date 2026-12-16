@@ -1,10 +1,10 @@
 {
-  "versionCode": 24,
-  "versionName": "5.1",
+  "versionCode": 25,
+  "versionName": "5.2",
   "force": true,
-  "notes": "• «إيه الصوت ده؟» بقى يعرف الأغنية أو الفيديو اللي شغّال على موبايلك نفسه (تيك توك، يوتيوب، أي تطبيق)\n• غنّيها أو قول كلمة منها وهو يدوّر عليها — ولحن من غير كلام: دندنه في جوجل\n• المايك بقى يسمع المزيكا أوضح\n• تحليل الروابط بقى أسرع بكتير\n• الزرار العائم بيطلّع ✓ لما التحميل يخلص و ✗ لو حصلت مشكلة\n• التحديث بينزل أسرع بكتير ويكمّل من مكان ما وقف\n• صلّحنا فيديو الشرح",
+  "notes": "• كيبورد Lumina: شكل كيبورد الآيفون بصوت الزراير والاهتزاز، عربي وإنجليزي، التشكيل، الإيموجي، اقتراح الكلمات، والكتابة بالصوت — فعّله من الإعدادات ← كيبورد Lumina\n• خطوط للكيبورد: شبه الآيفون وخطوط عربي، أو أي خط من عندك\n• فيديو الشرح بقى جوه التطبيق نفسه: بيشتغل على طول من غير نت ومن غير تقطيع\n• ساعة الخلفية بقت زجاج شفاف زي الآيفون",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.1-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.1-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.2-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.2-arm32-old-phones.apk"
   }
 }
