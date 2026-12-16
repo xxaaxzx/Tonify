@@ -1,10 +1,10 @@
 {
-  "versionCode": 20,
-  "versionName": "4.7",
+  "versionCode": 21,
+  "versionName": "4.8",
   "force": true,
-  "notes": "• دليل البرنامج بقى فيديو حقيقي بصوت صاحب البرنامج بيشرح كل حاجة\n• الوقت في السجل بقى بالعربي (من ٤ دقايق، من ساعتين…)",
+  "notes": "• دليل البرنامج: فيديو بصوت صاحب البرنامج بيشرح كل حاجة\n• الوقت في السجل بقى بالعربي",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v4.7-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v4.7-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v4.8-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v4.8-arm32-old-phones.apk"
   }
 }
