@@ -1,10 +1,10 @@
 {
-  "versionCode": 23,
-  "versionName": "5.0",
+  "versionCode": 24,
+  "versionName": "5.1",
   "force": true,
-  "notes": "• جديد: «إيه الصوت ده؟» — اعرف اسم أي أغنية أو قارئ قرآن أو أنشودة\n• من الزرار العائم: دوس عليه واختار تحميل الفيديو أو «إيه الصوت ده؟»\n• بيعرف الصوت من رابط الفيديو، أو يسمع الصوت اللي حواليك، أو من أي حاجة في المكتبة\n• حمّل الأغنية أو التلاوة اللي اتعرفت بضغطة\n• فيديو الشرح بقى يشتغل أسرع بكتير",
+  "notes": "• «إيه الصوت ده؟» بقى يعرف الأغنية أو الفيديو اللي شغّال على موبايلك نفسه (تيك توك، يوتيوب، أي تطبيق)\n• غنّيها أو قول كلمة منها وهو يدوّر عليها — ولحن من غير كلام: دندنه في جوجل\n• المايك بقى يسمع المزيكا أوضح\n• تحليل الروابط بقى أسرع بكتير\n• الزرار العائم بيطلّع ✓ لما التحميل يخلص و ✗ لو حصلت مشكلة\n• التحديث بينزل أسرع بكتير ويكمّل من مكان ما وقف\n• صلّحنا فيديو الشرح",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.0-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.0-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.1-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.1-arm32-old-phones.apk"
   }
 }
