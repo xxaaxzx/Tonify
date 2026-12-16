@@ -1,10 +1,10 @@
 {
-  "versionCode": 21,
-  "versionName": "4.8",
+  "versionCode": 22,
+  "versionName": "4.9",
   "force": true,
-  "notes": "• دليل البرنامج: فيديو بصوت صاحب البرنامج بيشرح كل حاجة\n• الوقت في السجل بقى بالعربي",
+  "notes": "• البرنامج بقى عربي وإنجليزي — غيّر اللغة من صفحة «تحديث»\n• اختار الجودة والصيغة قبل التحميل من أي موقع (تيك توك، إنستجرام، يوتيوب…)\n• فيديو: MP4 / MKV / MOV / WEBM / AVI — صوت: MP3 / M4A / WAV / OPUS / FLAC\n• تحليل الفيديو أسرع والتحميل بيبدأ علطول",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v4.8-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v4.8-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v4.9-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v4.9-arm32-old-phones.apk"
   }
 }
