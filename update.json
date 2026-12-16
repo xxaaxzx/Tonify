@@ -1,10 +1,10 @@
 {
-  "versionCode": 25,
-  "versionName": "5.2",
+  "versionCode": 26,
+  "versionName": "5.3",
   "force": true,
-  "notes": "• كيبورد Lumina: شكل كيبورد الآيفون بصوت الزراير والاهتزاز، عربي وإنجليزي، التشكيل، الإيموجي، اقتراح الكلمات، والكتابة بالصوت — فعّله من الإعدادات ← كيبورد Lumina\n• خطوط للكيبورد: شبه الآيفون وخطوط عربي، أو أي خط من عندك\n• فيديو الشرح بقى جوه التطبيق نفسه: بيشتغل على طول من غير نت ومن غير تقطيع\n• ساعة الخلفية بقت زجاج شفاف زي الآيفون",
+  "notes": "• شلنا الكيبورد خالص\n• فيديو الشرح جوه التطبيق: بيشتغل على طول من غير نت\n• ساعة الخلفية زجاج شفاف زي الآيفون",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.2-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.2-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.3-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.3-arm32-old-phones.apk"
   }
 }
