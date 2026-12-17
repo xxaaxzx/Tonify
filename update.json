@@ -1,10 +1,10 @@
 {
-  "versionCode": 26,
-  "versionName": "5.3",
+  "versionCode": 27,
+  "versionName": "5.4",
   "force": true,
-  "notes": "• شلنا الكيبورد خالص\n• فيديو الشرح جوه التطبيق: بيشتغل على طول من غير نت\n• ساعة الخلفية زجاج شفاف زي الآيفون",
+  "notes": "• «إيه الصوت ده؟» بقى دوسة واحدة: بيسمع على طول ويعرف لوحده — أغنية شغّالة على الموبايل أو جنبه، أو إنت بتغنّيها\n• من غير مشاركة شاشة ومن غير اختيارات\n• «إيه الأغنية دي؟» جوه شاشة التحميل لما تحمّل من رابط\n• شلنا الخطوط",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.3-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.3-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.4-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.4-arm32-old-phones.apk"
   }
 }
