@@ -1,10 +1,10 @@
 {
-  "versionCode": 29,
-  "versionName": "5.6",
+  "versionCode": 30,
+  "versionName": "5.7",
   "force": true,
-  "notes": "• العربي بقى اللغة الأساسية (تقدر تغيّرها من الإعدادات)\n• خط إنجليزي جديد أنضف\n• «إيه الصوت ده؟» أبسط: زرار واحد يعرف اللي شغّال جوه الموبايل",
+  "notes": "• «إيه الصوت ده؟» من الزرار العائم: بيسمع وهو الفيديو شغّال (تيك توك وغيره) من غير ما يوقّفه — الزرار بيلف بلون وردي، وأول ما يعرفها تظهرلك\n• العربي اللغة الأساسية + خط إنجليزي جديد",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.6-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.6-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.7-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.7-arm32-old-phones.apk"
   }
 }
