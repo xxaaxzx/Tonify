@@ -1,10 +1,10 @@
 {
-  "versionCode": 27,
-  "versionName": "5.4",
+  "versionCode": 28,
+  "versionName": "5.5",
   "force": true,
-  "notes": "• «إيه الصوت ده؟» بقى دوسة واحدة: بيسمع على طول ويعرف لوحده — أغنية شغّالة على الموبايل أو جنبه، أو إنت بتغنّيها\n• من غير مشاركة شاشة ومن غير اختيارات\n• «إيه الأغنية دي؟» جوه شاشة التحميل لما تحمّل من رابط\n• شلنا الخطوط",
+  "notes": "• «إيه الصوت ده؟» بيعرف الأغنية أو القرآن أو الأنشودة اللي شغّالة جوه الموبايل نفسه (يوتيوب، سبوتيفاي، أنغامي، تطبيقات القرآن…) من غير مشاركة شاشة — فعّل الإذن مرة واحدة بس\n• لو مش شغّال حاجة جوه الموبايل: بيسمع اللي حواليك أو إنت بتغنّيها لوحده",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.4-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.4-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.5-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.5-arm32-old-phones.apk"
   }
 }
