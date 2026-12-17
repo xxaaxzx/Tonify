@@ -1,10 +1,10 @@
 {
-  "versionCode": 30,
-  "versionName": "5.7",
+  "versionCode": 31,
+  "versionName": "5.8",
   "force": true,
-  "notes": "• «إيه الصوت ده؟» من الزرار العائم: بيسمع وهو الفيديو شغّال (تيك توك وغيره) من غير ما يوقّفه — الزرار بيلف بلون وردي، وأول ما يعرفها تظهرلك\n• العربي اللغة الأساسية + خط إنجليزي جديد",
+  "notes": "• الزرار العائم: الاختيارين بيظهروا فوق التطبيق من غير ما يفتح شاشة، فتيك توك والفيديو بيفضلوا شغّالين وهو بيسمع\n• المايك بقى أقوى في سماع الأغاني، والصوت الواطي بيتعلّى قبل التعرّف",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.7-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.7-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.8-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.8-arm32-old-phones.apk"
   }
 }
