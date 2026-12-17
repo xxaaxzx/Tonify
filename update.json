@@ -1,10 +1,10 @@
 {
-  "versionCode": 28,
-  "versionName": "5.5",
+  "versionCode": 29,
+  "versionName": "5.6",
   "force": true,
-  "notes": "• «إيه الصوت ده؟» بيعرف الأغنية أو القرآن أو الأنشودة اللي شغّالة جوه الموبايل نفسه (يوتيوب، سبوتيفاي، أنغامي، تطبيقات القرآن…) من غير مشاركة شاشة — فعّل الإذن مرة واحدة بس\n• لو مش شغّال حاجة جوه الموبايل: بيسمع اللي حواليك أو إنت بتغنّيها لوحده",
+  "notes": "• العربي بقى اللغة الأساسية (تقدر تغيّرها من الإعدادات)\n• خط إنجليزي جديد أنضف\n• «إيه الصوت ده؟» أبسط: زرار واحد يعرف اللي شغّال جوه الموبايل",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.5-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.5-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.6-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v5.6-arm32-old-phones.apk"
   }
 }
