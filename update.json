@@ -1,10 +1,10 @@
 {
-  "versionCode": 34,
-  "versionName": "6.1",
+  "versionCode": 35,
+  "versionName": "6.2",
   "force": true,
-  "notes": "• صفحة جديدة كاملة «النظام» تحت: كل شكل التليفون من مكان واحد\n• حط صورة شكل عاجبك والصفحة كلها تتحول زيها: الخلفية والويدجت والأيقونات والأسامي والأماكن\n• كذا شاشة في صورة واحدة، أو كذا صورة: كل واحدة تروح مكانها\n• الأيقونة اللي مش عندك بتيجي من النت\n• زجاج أقرب للآيفون: أوضح، وحوافه بتكسر الضوء\n• تصليح مركز الإشعارات: كان بيفضل فاضي بعد التحديث وبيقطّع",
+  "notes": "• الشكل اللي بتاخده من صورة بيظهرلك أسرع، والأيقونات اللي من النت بتكمّل وراه\n• بعد ما تحط الشكل بتروح على طول للصفحة اللي اتغيّرت\n• الأيقونات بتظهر أسرع أول ما الشاشة تفتح\n• تصليح: أيقونات كانت بتبان فاضية ساعات، أو بتختفي لو عندك برامج كتير\n• الإشعارات الكتير مابقتش تدخل تحت زراير الكشاف والكاميرا\n• شكل «لون واحد» بقى أوضح",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v6.1-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v6.1-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v6.2-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v6.2-arm32-old-phones.apk"
   }
 }
