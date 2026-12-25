@@ -1,10 +1,10 @@
 {
-  "versionCode": 33,
-  "versionName": "6.0",
+  "versionCode": 34,
+  "versionName": "6.1",
   "force": true,
-  "notes": "• حوّل التليفون كله لزجاج: شاشة رئيسية جديدة بأيقونات ودوك وبحث زجاج زي الآيفون (من صفحة خلفيات)\n• انسخ أي شكل من صورة: هات صورة شاشة عاجباك، وصفحتك تبقى زيها\n• لحد ٤ صفحات، كل صفحة بخلفيتها وشكلها\n• «أشكالي»: احفظ أي شكل وارجعله في أي وقت\n• إعدادات Lumina ومركز إشعارات زجاج",
+  "notes": "• صفحة جديدة كاملة «النظام» تحت: كل شكل التليفون من مكان واحد\n• حط صورة شكل عاجبك والصفحة كلها تتحول زيها: الخلفية والويدجت والأيقونات والأسامي والأماكن\n• كذا شاشة في صورة واحدة، أو كذا صورة: كل واحدة تروح مكانها\n• الأيقونة اللي مش عندك بتيجي من النت\n• زجاج أقرب للآيفون: أوضح، وحوافه بتكسر الضوء\n• تصليح مركز الإشعارات: كان بيفضل فاضي بعد التحديث وبيقطّع",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v6.0-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v6.0-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v6.1-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v6.1-arm32-old-phones.apk"
   }
 }
