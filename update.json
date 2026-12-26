@@ -1,10 +1,10 @@
 {
-  "versionCode": 39,
-  "versionName": "7.3",
+  "versionCode": 40,
+  "versionName": "7.4",
   "force": true,
-  "notes": "• جديد: لقطة شاشة بتاعة Lumina لوحدها، بنور أزرق بيجري على الشاشة وكارت «اتحفظت في الصور»\n• جديد: تسجيل شاشة وتسجيل صوت وقارئ QR جوه القايمة اللي بتنزل من فوق\n• جديد: اختار أزرار القايمتين بنفسك، وضغطتين على الجزيرة أو الشاشة أو الزرار الجانبي يفتحوا اللي تختاره\n• «إيه الصوت ده؟» بيسمع على طول من غير ما يوقّف الفيديو\n• دوسة على الساعة أو البطارية بتفتح القايمة، ودايرة حمرا على شمال الجزيرة وقت التسجيل\n• تصليح: التقليب والأيقونات وفتح البرامج",
+  "notes": "• البرنامج بيفتح مرة واحدة: كارت Lumina بيغطي حركة التليفون القديمة\n• لقطة الشاشة: شكل جديد زي «Saved to Memory»، وضغطتين على الجزيرة بقوا أسهل\n• زرار الباور مع خفض الصوت بيطلّع نور Lumina كمان\n• شاشة البرامج المفتوحة: من غير ضباب ولا ضل، وكروت أكبر وأنضف\n• وانت في مكالمة: الجزيرة بقت قصيرة ومابتركبش على عدّاد التليفون",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.3-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.3-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.4-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.4-arm32-old-phones.apk"
   }
 }
