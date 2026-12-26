@@ -1,10 +1,10 @@
 {
-  "versionCode": 41,
-  "versionName": "7.5",
+  "versionCode": 42,
+  "versionName": "7.6",
   "force": true,
-  "notes": "• شريط Lumina فوق كل البرامج: الساعة والشبكة والبطارية بدل بتوع التليفون\n• خط تحت زي الآيفون بدل خط سامسونج: السحب لفوق للرئيسية، واسحب واستنى للبرامج المفتوحة. محتاج تختار Buttons مرة واحدة، وLumina هيوريك مكانها\n• خلفية Lumina تبقى ورا البرامج وانت خارج بدل الخلفية القديمة (دوسة واحدة)\n• لقطة الشاشة: الشاشة البيضا مابقتش تتقلب أزرق، والنور بقى تحت بس\n• البرنامج مابيبانش ورا الكارت وهو بيفتح، والجزيرة مابتختفيش لحظة",
+  "notes": "• السحب من أعلى الشاشة، حتى لو بسرعة ومن أول الحافة، بيفتح لوحة Lumina جوه البرامج وعلى الرئيسية\n• شريط Lumina بيفضل مكانه والبرنامج بيفتح، وزرار الرجوع بيقفل اللوحة\n• وضع الأزرار (Buttons): خط Lumina بيغطي أزرار التليفون\n• السحب لفوق على الرئيسية مابقاش يفتح قايمة البرامج\n• لقطة الشاشة: الضوء مرة واحدة لكل لقطة، ومابيتكررش مع التعديل والحفظ\n• الإشعار مابيجيش مرتين",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.5-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.5-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.6-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.6-arm32-old-phones.apk"
   }
 }
