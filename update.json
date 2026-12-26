@@ -1,10 +1,10 @@
 {
-  "versionCode": 37,
-  "versionName": "7.1",
+  "versionCode": 38,
+  "versionName": "7.2",
   "force": true,
-  "notes": "• جديد: خروج ناعم من البرامج — شاشة Lumina نفسها ورا أي برنامج وانت طالع («النظام» ← الخروج من البرامج)\n• جديد: كشاف الجزيرة بنفس شكل الآيفون، واسحب لفوق وتحت تغيّر قوته لو تليفونك بيدعمها\n• جديد: البرنامج بيفتح من أيقونته زي الآيفون\n• تجريبي: شاشة البرامج المفتوحة بتاعة Lumina\n• تصليح: الساعة والعلامات اللي كانت بتظهر مرتين فوق بعض\n• تصليح: الأيقونات اللي كانت باينة ورا مركز التحكم والمكتبة\n• تصليح: البرامج اللي كانت بتعدي فوق خانة البحث، والقايمة اللي كانت بتيجي فوق الأيقونة",
+  "notes": "• تصليح: البرامج اللي مش راضية تفتح من شاشة Lumina. لو طريقة ماشتغلتش بتتجرب طريقة تانية لوحدها\n• الجزيرة بمقاسات الآيفون: دوسة تفتح البرنامج، ودوسة طويلة تفتح الجزيرة نفسها\n• جديد في الجزيرة: عدم الإزعاج، وكارت البطارية الضعيفة، وزرار اختيار السماعة\n• جديد: خطوات سهلة لو Lumina رمادي في إمكانية الوصول («النظام» ← فوق كل البرامج)",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.1-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.1-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.2-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.2-arm32-old-phones.apk"
   }
 }
