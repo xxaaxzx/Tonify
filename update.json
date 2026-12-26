@@ -1,10 +1,10 @@
 {
-  "versionCode": 43,
-  "versionName": "7.7",
+  "versionCode": 44,
+  "versionName": "7.8",
   "force": true,
-  "notes": "• الدخول والخروج من البرامج أخف: Lumina بترسم حاجات أقل بكتير وقت الحركة\n• اتصلح سبب تهنيج: الشريط والخط كانوا بيترسموا من غير توقف\n• الإشعار بييجي مرة واحدة، من التليفون بس\n• الـDock بيقف كامل فوق خط Lumina لما تختار Buttons",
+  "notes": "• الشاشة مابقتش تزحلق يمين لوحدها لما تطلع من برنامج بخط Lumina، وبترجع لنفس الصفحة اللي كنت فيها\n• البرنامج بيفتح مرة واحدة: الكارت الأول وبعده البرنامج\n• تسجيل الشاشة بيسألك بصوت إيه: التليفون، المايك، الاتنين، أو من غير صوت",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.7-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.7-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.8-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.8-arm32-old-phones.apk"
   }
 }
