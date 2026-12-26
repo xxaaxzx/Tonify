@@ -1,10 +1,10 @@
 {
-  "versionCode": 44,
-  "versionName": "7.8",
+  "versionCode": 45,
+  "versionName": "7.9",
   "force": true,
-  "notes": "• الشاشة مابقتش تزحلق يمين لوحدها لما تطلع من برنامج بخط Lumina، وبترجع لنفس الصفحة اللي كنت فيها\n• البرنامج بيفتح مرة واحدة: الكارت الأول وبعده البرنامج\n• تسجيل الشاشة بيسألك بصوت إيه: التليفون، المايك، الاتنين، أو من غير صوت",
+  "notes": "• لقطة الشاشة بزراير التليفون بتطلع مرة واحدة: Lumina مابقتش تطلّع لقطتها فوق لقطة سامسونج\n• عايز لقطة Lumina بس؟ من «الأدوات والضغطتين»: افتح صفحة لقطات سامسونج، اقفل الشريط، وأكّد",
   "apk": {
-    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.8-arm64.apk",
-    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.8-arm32-old-phones.apk"
+    "arm64-v8a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.9-arm64.apk",
+    "armeabi-v7a": "https://raw.githubusercontent.com/xxaaxzx/Tonify/main/apk/Lumina-v7.9-arm32-old-phones.apk"
   }
 }
